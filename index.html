@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forja RPG</title>   <link rel="preload" as="image" href="mapa.jpg">
+  <link rel="preload" as="image" href="inicio.jpg">  <link rel="stylesheet" href="style.css">
+</head><body><div id="telaInicial">
+<div id="loading">
+  <div class="loadingBox">
+    <h2>⚒️ Carregando Forja...</h2>
+    <p>Preparando a vila geek</p>
+  </div>
+</div> 
+  <div class="botaoRPG" onclick="entrarJogo()">▶ Entrar</div>
+</div><!-- 🗺️ JOGO --><div id="game">
+  <div id="mapa"><!-- 📱 CONTROLES MOBILE -->
+<div id="controlesMobile">
+  <button class="btnMove" data-move="up">▲</button>
+
+  <div>
+    <button class="btnMove" data-move="left">◀</button>
+    <button id="btnInteragir">E</button>
+    <button class="btnMove" data-move="right">▶</button>
+  </div>
+
+  <button class="btnMove" data-move="down">▼</button>
+</div>
+
+
+<div id="inventarioHUD">🎒 Inventário</div>
+
+<div id="inventarioBox">
+  <h2>🎒 Inventário</h2>
+  <div id="listaInventario"></div>
+  <button onclick="enviarPedidoWhatsApp()">Finalizar pedido no WhatsApp</button>
+  <button onclick="fecharInventario()">Fechar</button>
+</div>
+
+
+<div id="moedasHUD">💰 0</div>
+
+<!-- ELEMENTOS DO MAPA -->
+<div id="bau"></div>
+<div id="npc"></div>
+<div id="player"></div>
+<div id="dialogo"></div>
+
+<!-- 🏪 LOJA -->
+<div id="menuLoja">
+  <h2 id="tituloLoja"></h2>
+  <div id="opcoesLoja"></div>
+
+  <div id="produtoPreview">
+    <h3 id="nomeProduto"></h3>
+    <img id="imagemProduto" src="">
+  </div>
+
+  <button onclick="fecharLoja()">Fechar</button>
+</div>
+
+  </div>
+</div><script src="script.js"></script></body>
+</html>
